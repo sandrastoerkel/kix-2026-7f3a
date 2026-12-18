@@ -1349,7 +1349,7 @@ const DAYS = [
  img:W("e/ef/JR_Series-N700S-J30_Nozomi-4.jpg/1920px-JR_Series-N700S-J30_Nozomi-4.jpg"), cr:"N700S Nozomi · Wikimedia Commons",
  note:"Kein langer Transfer mehr: vormittags noch Kyoto, nachmittags in gut zwei Stunden mit dem Nozomi nach Tokio.",
  fix:[
-  {t:"14:30 ○", b:"Nozomi 256 Kyoto → Tokio – gewählt, noch nicht gebucht", s:"<b>Nozomi 256</b> ab Kyoto 14:30, an Tokio 16:45 (startet in Shin-Osaka, deshalb meist leerer) · Ausweichzüge: <b>Nozomi 24</b> ab 14:01, an 16:15 · <b>Nozomi 26</b> ab 14:21, an 16:33 (Fahrplan JR West für Sa 19.12., Stand 17.12.) · ¥14.170 Erw. res. / ~¥7.080 Kind · Familie ~¥42.500 · Koffer über 160 cm (Länge + Breite + Höhe): Plätze „mit Gepäckfläche“ in der letzten Reihe des Wagens reservieren, kostet nichts extra, ohne Reservierung ¥1.000 Gebühr · für den Fuji-Blick Platz E (Fenster, auf der Seite mit den Plätzen D und E), z. B. B–E der letzten Reihe · Fuji zwischen Shizuoka und Shin-Fuji, ca. 40–50 Min. vor Tokio"},
+  {t:"14:30 ✓", b:"Gebucht: Nozomi 256 Kyoto → Tokio", s:"smartEX, 2 Erwachsene + 2 Kinder, ¥41.900 für alle vier · Kyoto ab 14:30, Tokio an 16:45 · keine IC-Karte hinterlegt: vor dem Einsteigen Tickets am Automaten im Bahnhof Kyoto abholen oder QR-Ticket ausdrucken · Reservierungsnummer in der smartEX-App · Koffer über 160 cm (Länge + Breite + Höhe) brauchen einen Platz „mit Gepäckfläche“ in der letzten Reihe, sonst ¥1.000 Gebühr · Fuji-Blick auf der Seite mit Platz E, zwischen Shizuoka und Shin-Fuji, ca. 40–50 Min. vor Tokio"},
   {t:"abends", b:"Check-in APA Hotel & Resort Nishishinjuku Gochome Ekimae Tower", s:"Gebucht ✓ · 2 Zimmer · Honmachi 3-14-1, Shibuya-ku, Tokio 151-0071 · laut APA 1 Gehminute zur Station Nishi-shinjuku-gochome (Oedo-Linie) · Weg ab Tokyo Station am Tag selbst in Google Maps prüfen"}
  ],
  slots:[
@@ -1388,12 +1388,11 @@ const DAYS = [
  ]},
 
 /* ---------- 9 ---------- */
-{k:"日", dt:"So 20.12.", title:"Fuji-Tag am Kawaguchiko-See",
+{k:"日", dt:"So 20.12.", title:"Tokio statt Fuji (Fuji-Tour storniert)",
  img:W("a/a2/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg/1920px-View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg"), cr:"Chureito-Pagode und Fuji · Wikimedia Commons",
- note:"Tagesausflug zum Fuji, direkt vom Hotel in Shinjuku aus. Im Winter ist der Berg am häufigsten klar zu sehen, er versteckt sich aber oft in eigenen Wolken. Wenn für den Tag Wolken angesagt sind, nehmt lieber das Tokio-Programm weiter unten — den Fuji seht ihr dann vom Shinkansen am 25.12. (Platz E).",
+ note:"Die Fuji-Bustour ist storniert (18.12.). Heute gilt das Tokio-Programm weiter unten. Den Fuji seht ihr vom Shinkansen am 19.12. und am 25.12. (Platz E).",
  fix:[
-  {t:"07:45 ✓", b:"Gebucht: Fuji-Bustour ab Shinjuku (Klook)", s:"Treffpunkt Tokyo Mode Gakuen (Cocoon Tower, Nishi-Shinjuku), Abfahrt <b>08:00</b> (vom Veranstalter vorverlegt, vorher 08:30 — wegen Stau und frühem Sonnenuntergang) · gegen 07:20 im Hotel losgehen: zu Fuß ca. 1,5 km, rund 20 Min., oder Oedo-Linie 1 Station bis Tochomae, dann ca. 400 m zu Fuß · Stationen: Oishi-Park am Kawaguchiko, Lawson-Fotospot, Chureito-Pagode (viele Stufen), Fujiyoshida, Oshino Hakkai, Schwäne am Yamanaka-See · Mittagessen nicht inklusive — Konbini-Proviant mitnehmen"},
-  {t:"~18–20 Uhr", b:"Rückkehr nach Shinjuku", s:"Bus setzt in Shinjuku ab, je nach Stau · kostenlos stornierbar bis 24 Std. vorher — bei schlechter Fuji-Vorhersage am 19.12. stornieren und Tokio-Programm machen"}
+  {t:"storniert", b:"Fuji-Bustour ab Shinjuku (Klook) – storniert", s:"Am 18.12. storniert · Erstattung in der Klook-App unter „Buchungen“ prüfen · stattdessen Tokio-Programm weiter unten"}
  ],
  slots:[
   {h:"Den Fuji sehen", hint:"lässt sich kombinieren", opts:[
@@ -1410,7 +1409,7 @@ const DAYS = [
     why:"FUJIYAMA ab 110 cm (bis 130 cm nur mit Begleitung ab Mittelschulalter), Takabisha und Eejanaika ab 125 cm. Die großen Bahnen sind heftig. Öffnungszeiten im Winter vorher im offiziellen Kalender prüfen [OFFEN].",
     meta:"halber Tag · Eintritt frei · Tagespass Erw. ca. ¥6.000–7.900, Grundschüler ¥4.400–5.100", maps:M("Fuji-Q Highland")}
   ]},
-  {h:"Statt Fuji: Vormittag in Tokio", hint:"falls Wolken angesagt sind", opts:[
+  {h:"Statt Fuji: Vormittag in Tokio", hint:"Fuji-Tour storniert", opts:[
    {id:"d9a", c:"tempel", n:"Meiji Jingu", tags:["tip"],
     what:"Ein Shinto-Schrein mitten in einem 70 Hektar großen Wald, der vor gut hundert Jahren komplett von Hand gepflanzt wurde — 100.000 Bäume aus ganz Japan. Vom Bahnhof Harajuku führt ein breiter Kiesweg unter riesigen Holz-Torii hindurch.",
     why:"Man geht drei Minuten und hört die Stadt nicht mehr. Sonntags finden hier oft traditionelle Hochzeitszüge statt, das ist Zufall und kostet nichts. <b>Für die Kinder:</b> am Schrein kann jeder ein Ema-Holztäfelchen kaufen, einen Wunsch daraufschreiben und aufhängen — ein schönes Familienritual zum Reisestart. Dazu die Wand aus gestifteten Sake-Fässern gleich am Eingang.",
@@ -1729,7 +1728,7 @@ const CHECKS = [
   {id:"c6", t:"USJ Mo 14.12. — gebucht", s:"1-Tages Studio Pass über die Klook-App (gebucht 11.11.2026): 2 Erwachsene à MYR 241 + 2 Kinder (4–11) à MYR 149 = MYR 780 (≈ 156 €). Nicht stornierbar, aber umbuchbar. QR-Codes in der Klook-App unter „Buchungen“; ab dem Folgetag in die offizielle USJ-App übernehmbar. Ohne Express Pass — kann bei Klook separat dazugebucht werden (Express 4 Minecart & JAWS am 14.12. auf der Website 110 € ≈ MYR 550 pro Person).", done:1},
   {id:"c7", t:"Tokyo DisneySea Mi 23.12. — gebucht", s:"Tokyo DisneySea 1-Day Passport über die Klook-App (gebucht 11.11.2026): 2 Erwachsene + 2 Kinder (4–11), zusammen MYR 828 (≈ 166 €). Ohne Zusatzangebote. QR-Codes in der Klook-App unter „Buchungen“; für Fantasy Springs und Premier Access die Tickets in der offiziellen Tokyo Disney Resort App verknüpfen.", done:1},
   {id:"c21", t:"Harry-Potter-Studio Di 22.12., 9:00 Uhr — gebucht", s:"Warner Bros. Studio Tour Tokyo über die Klook-App (gebucht 11.11.2026): Einlass 9:00 Uhr, 2 Erwachsene + 2 Kinder (4–11), MYR 572 (≈ 114 €). Nicht stornierbar. Ca. 20 Min. vor Einlass da sein → gegen 8:00 Uhr im Hotel losgehen (Oedo-Linie bis Toshimaen, ohne Umsteigen). QR-Codes in der Klook-App unter „Buchungen“.", done:1},
-  {id:"c11b", t:"Fuji-Tagestour So 20.12. — gebucht", s:"Klook: „Entdeckungstour zu den prächtigen Landschaften des Fuji“ (gebucht 11.11.2026), englischsprachiger Reiseleiter, 4 Personen. Treffpunkt Tokyo Mode Gakuen (Cocoon Tower, Nishi-Shinjuku), Abfahrt 08:00 Uhr (vom Veranstalter für alle Touren ab 20.11. vorverlegt, vorher 08:30; Programm unverändert; neue Zeit am 15.11. per E-Mail an den Veranstalter bestätigt) — 15 Min. vorher da sein, also gegen 07:20 Uhr im Hotel losgehen. Rückkehr Shinjuku ca. 18–20 Uhr. Kostenlos stornierbar bis 24 Std. vorher — am 19.12. Wetter prüfen. Am Vortag gegen 18 Uhr kommt eine E-Mail mit Reiseleiter-Infos und LINE-Gruppe (Spam-Ordner prüfen). Fuji-Excursion-Zug entfällt.", done:1},
+  {id:"c11b", t:"Fuji-Tagestour So 20.12. — storniert", s:"Klook-Tour am 18.12.2026 storniert. Erstattung in der Klook-App unter „Buchungen“ prüfen. Am 20.12. gilt das Tokio-Programm.", done:1},
   {id:"c1", t:"Hotel Kyoto 17.–19.12. — bestätigt", s:"The Garden Hotel Kyoto Gojo, Deluxe Familienzimmer (47 m², 2 Einzelbetten, Schlafsofa und 2 Futons, eigene Küche) für alle vier, ca. MYR 1.038 für 2 Nächte. U-Bahn-Station Gojo ca. 100 m. Stornierungsbedingungen und Buchungsnummer stehen in der Booking.com-App.", done:1}
  ]},
  {g:"Sofort — je früher, desto besser", items:[
@@ -1741,7 +1740,7 @@ const CHECKS = [
  {g:"November — die harten Termine", items:[
   {id:"c9", t:"Ghibli Museum für Mo 21.12.", s:"Verkauf über Lawson Ticket am 10. des Vormonats, 10:00 JST = 09:00 Uhr KL-Zeit. Dezember-Termine sind schnell weg. Lawson-Account vorher anlegen, mehrere Geräte gleichzeitig bereithalten.", due:"10.11., 09:00 KL", hard:1},
   {id:"c10", t:"Sagano-Bummelbahn für Fr 18.12.", s:"Online-Verkauf genau einen Monat vorher, ab 0:00 Uhr japanischer Zeit. Einen Zug ab 16:30 wählen, dann fahrt ihr mit Lichtaktion.", due:"ab 18.11.", hard:1},
-  {id:"c11", t:"Nozomi Kyoto → Tokio für Sa 19.12.", s:"Gewählt: Nozomi 256 ab 14:30 (an Tokio 16:45), noch buchen. Ausweichzüge: Nozomi 24 ab 14:01 oder Nozomi 26 ab 14:21. Vier Plätze zusammen, Fensterplatz E für den Fuji-Blick. Bei großen Koffern Plätze mit Gepäckfläche in der letzten Reihe reservieren.", due:"ab 19.11."},
+  {id:"c11", t:"Nozomi Kyoto → Tokio Sa 19.12. — gebucht", s:"smartEX (gebucht 18.12.2026): Nozomi 256, Kyoto ab 14:30, Tokio an 16:45, 2 Erwachsene + 2 Kinder, ¥41.900. Keine IC-Karte hinterlegt: vor dem Einsteigen Tickets am Automaten im Bahnhof Kyoto abholen oder QR-Ticket ausdrucken. Reservierungsnummer in der smartEX-App.", due:"ab 19.11.", done:1},
   {id:"c12", t:"Tokyo Skytree für Di 22.12.", s:"Online 30 Tage vorher, günstiger als vor Ort und ohne Schlange.", due:"ab 24.11."},
   {id:"c13", t:"Nozomi Tokio→Shin-Osaka für Fr 25.12.", s:"Der wichtigste Zug der Reise: Freitag kurz vor der Neujahrswelle. Nachmittagsabfahrt, vier Plätze zusammen, Fensterplatz E für den Fuji-Blick.", due:"ab 25.11.", hard:1},
   {id:"c14", t:"Shibuya Sky Zeitslot", s:"Sonnenuntergangs-Slots gehen zuerst weg. Ca. vier Wochen vorher buchen.", due:"ab Ende Nov."},
@@ -1809,7 +1808,7 @@ const HOTELS = [
 const TRAINS = [
  ["KIX → Namba","Nankai Airport Express","45 Min.","¥970","¥490","¥2.920"],
  ["Osaka → Kyoto","JR Special Rapid","30 Min.","¥580","¥290","¥1.740"],
- ["Kyoto → Tokio","Nozomi, reserviert","2:15","¥14.170","~¥7.080","~¥42.500"],
+ ["Kyoto → Tokio","Nozomi 256, gebucht (smartEX)","2:15","—","—","¥41.900"],
  ["Tokio → Shin-Osaka","Nozomi, reserviert","2:30","¥14.720","¥7.360","¥44.160"],
  ["Shinjuku ⇄ Kawaguchiko","Fuji Excursion","1:53","¥4.200","[OFFEN]","~¥25.200 hin & zurück, geschätzt"],
  ["Shin-Osaka → Rinku Town","Haruka bis Hineno + 1 Station","[OFFEN]","[OFFEN]","[OFFEN]","[OFFEN]"],
